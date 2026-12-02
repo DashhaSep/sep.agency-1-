@@ -13,10 +13,10 @@ window.GALLERY_CONFIG = {
   },
   images: [
     {
-      src: "images/Bottle_Mockup3.png",
+      src: "images/Bottle_Mockup3.jpg",
     },
     {
-      src: "images/iPhone_Mockup.png",
+      src: "images/iPhone_Mockup.jpg",
     },
     {
       src: "images/18.jpg",
@@ -28,25 +28,25 @@ window.GALLERY_CONFIG = {
       src: "images/Slide_16_9_-_6.jpg",
     },
     {
-      src: "images/6_3_1.png",
+      src: "images/6_3_1.jpg",
     },
     {
-      src: "images/1-2__________.png",
+      src: "images/1-2__________.jpg",
     },
     {
-      src: "images/4-2.png",
+      src: "images/4-2.jpg",
     },
     {
-      src: "images/Double_Poster_Mockup.png",
+      src: "images/Double_Poster_Mockup.jpg",
     },
     {
-      src: "images/Poster_Mockup_101.png",
+      src: "images/Poster_Mockup_101.jpg",
     },
     {
-      src: "images/iPad_Mockup_3.png",
+      src: "images/iPad_Mockup_3.jpg",
     },
     {
-      src: "images/_______6_.png",
+      src: "images/_______6_.jpg",
     },
     {
       src: "images/Slide_16_9_-_329.jpg",
@@ -55,16 +55,16 @@ window.GALLERY_CONFIG = {
       src: "images/Slide_16_9_-_223.jpg",
     },
     {
-      src: "images/Box_Mockup_2.png",
+      src: "images/Box_Mockup_2.jpg",
     },
     {
-      src: "images/Poster_Mockup__2_.png",
+      src: "images/Poster_Mockup__2_.jpg",
     },
     {
-      src: "images/Tote_Bag_Mockup__2_.png",
+      src: "images/Tote_Bag_Mockup__2_.jpg",
     },
     {
-      src: "images/urban_sidewalk_poster_billboard.png",
+      src: "images/urban_sidewalk_poster_billboard.jpg",
     },
     {
       src: "images/38.jpg",
@@ -82,19 +82,19 @@ window.GALLERY_CONFIG = {
       src: "images/30.jpg",
     },
     {
-      src: "images/888.png",
+      src: "images/888.jpg",
     },
     {
-      src: "images/Banner.png",
+      src: "images/Banner.jpg",
     },
     {
-      src: "images/Book_Mockup__2__3.png",
+      src: "images/Book_Mockup__2__3.jpg",
     },
     {
-      src: "images/Business_Card_3.png",
+      src: "images/Business_Card_3.jpg",
     },
     {
-      src: "images/Paper_Bag_Mockup__1__3.png",
+      src: "images/Paper_Bag_Mockup__1__3.jpg",
     },
   ],
   imageSize: 0.8,

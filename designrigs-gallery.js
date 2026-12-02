@@ -801,10 +801,8 @@
 
     this._onPointerUp = function (e) {
       if (e.pointerId !== self._pointer.id) return;
-      var wasClick = self._pointer.down && !self._pointer.moved;
       self._pointer.down = false;
       self._pointer.id = null;
-      if (wasClick) self._handleClick(e.clientX, e.clientY);
     };
 
     this._onWheel = function (e) {
