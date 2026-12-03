@@ -16,7 +16,13 @@
         <a href="../index.html#projects">проекты</a>
         <a href="../index.html#footer">контакты</a>
       </nav>
-      <a target="_blank" rel="noopener noreferrer" class="button" href="https://t.me/dashha_sep">связаться</a>
+      <a
+        target="_blank"
+        rel="noopener noreferrer"
+        class="button"
+        href="https://t.me/dashha_sep"
+        >связаться</a
+      >
     </header>
     <main>
       <!-- Экран 1: цвета меняются резко, без переходов -->
@@ -162,7 +168,12 @@
         </div>
         <div class="footer-column">
           <h2 class="footer-heading">Больше о нас</h2>
-          <a href="https://www.instagram.com/sep_agency?dmpr=OXowZW5kY2o0Mmd1&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a
+            href="https://www.instagram.com/sep_agency?dmpr=OXowZW5kY2o0Mmd1&amp;utm_source=qr"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
           <a
             href="https://t.me/sep_agency"
             target="_blank"
@@ -207,25 +218,43 @@
         const isPurpleTarget = (target) => {
           const interactive = target.closest("a, button, [role='button']");
           if (!interactive) return false;
-          if (interactive.matches(".button, .nav-contact, .contact-button, .cta-button, .orange-button, [data-cursor-purple]")) return true;
+          if (
+            interactive.matches(
+              ".button, .nav-contact, .contact-button, .cta-button, .orange-button, [data-cursor-purple]",
+            )
+          )
+            return true;
           const bg = getComputedStyle(interactive).backgroundColor;
           const values = bg.match(/[\d.]+/g)?.map(Number);
           // Для прочих кнопок: фиолетовый, когда фон явно оранжевый.
-          return !!values && values.length >= 3 && values[0] > 190 && values[1] < 170 && values[2] < 120;
+          return (
+            !!values &&
+            values.length >= 3 &&
+            values[0] > 190 &&
+            values[1] < 170 &&
+            values[2] < 120
+          );
         };
 
-        document.addEventListener("pointermove", (event) => {
-          if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
-          cursor.style.left = `${event.clientX}px`;
-          cursor.style.top = `${event.clientY}px`;
-          cursor.classList.add("is-visible");
-          cursor.classList.toggle("is-purple", isPurpleTarget(event.target));
-        }, { passive: true });
+        document.addEventListener(
+          "pointermove",
+          (event) => {
+            if (event.pointerType !== "mouse" && event.pointerType !== "pen")
+              return;
+            cursor.style.left = `${event.clientX}px`;
+            cursor.style.top = `${event.clientY}px`;
+            cursor.classList.add("is-visible");
+            cursor.classList.toggle("is-purple", isPurpleTarget(event.target));
+          },
+          { passive: true },
+        );
 
         document.addEventListener("pointerout", (event) => {
           if (!event.relatedTarget) cursor.classList.remove("is-visible");
         });
-        window.addEventListener("blur", () => cursor.classList.remove("is-visible"));
+        window.addEventListener("blur", () =>
+          cursor.classList.remove("is-visible"),
+        );
       })();
     </script>
   </body>
